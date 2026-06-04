@@ -1,0 +1,35 @@
+{
+  "info": {
+    "name": "GitHub Profile Analyzer",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Analyze Profile",
+      "request": {
+        "method": "POST",
+        "url": {
+          "raw": "http://localhost:5000/api/profiles/analyze/octocat"
+        }
+      }
+    },
+    {
+      "name": "Get All Profiles",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/profiles"
+        }
+      }
+    },
+    {
+      "name": "Get Single Profile",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/profiles/octocat"
+        }
+      }
+    }
+  ]
+}
